@@ -1,6 +1,10 @@
 {
   "tickers": [
-    "CRWD"
+    "MRVL",
+    "GOOGL",
+    "NVDA",
+    "CRWD",
+    "AVGO"
   ],
   "meta": {
     "CRWD": {
@@ -14,6 +18,54 @@
       "claude_confidence": 0.65,
       "claude_reasoning": "CrowdStrike's cloud security segment crossing $1B in ARR is a credible fundamental milestone that, combined with new AI-driven product rollouts, provides a durable catalyst justifying the move; however, the moderate volume ratio (1.6x) and unconfirmed $43.9B Zscaler bid headline introduce uncertainty that warrants cautious monitoring rather than aggressive conviction.",
       "gap_catalyst": false
+    },
+    "GOOGL": {
+      "ticker": "GOOGL",
+      "source": "premarket_gap_news",
+      "price": 294.83,
+      "pct_change": 7.32,
+      "vol_ratio": null,
+      "near_52wk": false,
+      "news_polarity": 0.21,
+      "claude_confidence": null,
+      "claude_reasoning": null,
+      "gap_catalyst": true
+    },
+    "MRVL": {
+      "ticker": "MRVL",
+      "source": "premarket_gap_news",
+      "price": 150.71,
+      "pct_change": 6.8,
+      "vol_ratio": null,
+      "near_52wk": false,
+      "news_polarity": 0.12,
+      "claude_confidence": null,
+      "claude_reasoning": null,
+      "gap_catalyst": true
+    },
+    "AVGO": {
+      "ticker": "AVGO",
+      "source": "premarket_gap_news",
+      "price": 331.89,
+      "pct_change": 6.35,
+      "vol_ratio": null,
+      "near_52wk": false,
+      "news_polarity": 0.14,
+      "claude_confidence": null,
+      "claude_reasoning": null,
+      "gap_catalyst": true
+    },
+    "NVDA": {
+      "ticker": "NVDA",
+      "source": "premarket_gap_news",
+      "price": 158.4,
+      "pct_change": 5.18,
+      "vol_ratio": null,
+      "near_52wk": false,
+      "news_polarity": 0.14,
+      "claude_confidence": null,
+      "claude_reasoning": null,
+      "gap_catalyst": true
     }
   }
 }
