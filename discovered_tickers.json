@@ -1,84 +1,19 @@
 {
   "tickers": [
-    "SMCI",
-    "ARM",
-    "AVGO",
-    "AMD",
-    "SOXL",
-    "TSLA"
+    "CRWD"
   ],
   "meta": {
-    "SOXL": {
-      "ticker": "SOXL",
+    "CRWD": {
+      "ticker": "CRWD",
       "source": "discovery",
-      "price": 38.97,
-      "pct_change": 21.52,
-      "vol_ratio": 2.08,
+      "price": 235.2,
+      "pct_change": 8.39,
+      "vol_ratio": 1.65,
       "near_52wk": false,
       "news_polarity": null,
-      "claude_confidence": 0.7,
-      "claude_reasoning": "auto-pass: vol>=2x and move>=7% (strong price action)",
+      "claude_confidence": 0.65,
+      "claude_reasoning": "CrowdStrike's cloud security segment crossing $1B in ARR is a credible fundamental milestone that, combined with new AI-driven product rollouts, provides a durable catalyst justifying the move; however, the moderate volume ratio (1.6x) and unconfirmed $43.9B Zscaler bid headline introduce uncertainty that warrants cautious monitoring rather than aggressive conviction.",
       "gap_catalyst": false
-    },
-    "TSLA": {
-      "ticker": "TSLA",
-      "source": "premarket_gap_news",
-      "price": 412.86,
-      "pct_change": 8.59,
-      "vol_ratio": null,
-      "near_52wk": false,
-      "news_polarity": 0.11,
-      "claude_confidence": null,
-      "claude_reasoning": null,
-      "gap_catalyst": true
-    },
-    "ARM": {
-      "ticker": "ARM",
-      "source": "premarket_gap_news",
-      "price": 175.49,
-      "pct_change": 8.55,
-      "vol_ratio": null,
-      "near_52wk": false,
-      "news_polarity": 0.12,
-      "claude_confidence": null,
-      "claude_reasoning": null,
-      "gap_catalyst": true
-    },
-    "AMD": {
-      "ticker": "AMD",
-      "source": "premarket_gap_news",
-      "price": 433.1,
-      "pct_change": 6.74,
-      "vol_ratio": null,
-      "near_52wk": false,
-      "news_polarity": 0.13,
-      "claude_confidence": null,
-      "claude_reasoning": null,
-      "gap_catalyst": true
-    },
-    "AVGO": {
-      "ticker": "AVGO",
-      "source": "premarket_gap_news",
-      "price": 318.39,
-      "pct_change": 5.91,
-      "vol_ratio": null,
-      "near_52wk": false,
-      "news_polarity": 0.19,
-      "claude_confidence": null,
-      "claude_reasoning": null,
-      "gap_catalyst": true
-    },
-    "SMCI": {
-      "ticker": "SMCI",
-      "source": "premarket_gap_news",
-      "price": 24.23,
-      "pct_change": 3.9,
-      "vol_ratio": null,
-      "near_52wk": false,
-      "news_polarity": 0.11,
-      "claude_confidence": null,
-      "claude_reasoning": null,
-      "gap_catalyst": true
     }
   }
 }
