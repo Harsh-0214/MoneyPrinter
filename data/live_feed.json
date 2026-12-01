@@ -18,7 +18,11 @@
         "premarket",
         "market_open",
         "continuous"
-      ]
+      ],
+      "pnl_dollar": 0,
+      "trades_executed": 0,
+      "win_rate": 0,
+      "portfolio_value": 33088.47
     },
     "2026-11-30": {
       "date": "2026-11-30",
@@ -54353,7 +54357,7 @@
     }
   ],
   "portfolio": {
-    "updated": "2026-12-01T20:59:09.028649+00:00",
+    "updated": "2026-12-01T21:15:55.290757+00:00",
     "equity": 33088.47,
     "cash": 33088.47,
     "buying_power": 132353.88,
