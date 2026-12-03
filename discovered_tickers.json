@@ -1,45 +1,32 @@
 {
   "tickers": [
-    "SOFI",
-    "SMCI",
-    "AMD"
+    "MDB",
+    "SNOW"
   ],
   "meta": {
-    "SMCI": {
-      "ticker": "SMCI",
-      "source": "premarket_gap_news",
-      "price": 25.45,
-      "pct_change": 7.07,
-      "vol_ratio": null,
+    "MDB": {
+      "ticker": "MDB",
+      "source": "discovery",
+      "price": 270.98,
+      "pct_change": 19.53,
+      "vol_ratio": 3.84,
       "near_52wk": false,
-      "news_polarity": 0.19,
-      "claude_confidence": null,
-      "claude_reasoning": null,
-      "gap_catalyst": true
+      "news_polarity": null,
+      "claude_confidence": 0.7,
+      "claude_reasoning": "auto-pass: vol>=2x and move>=7% (strong price action)",
+      "gap_catalyst": false
     },
-    "AMD": {
-      "ticker": "AMD",
-      "source": "premarket_gap_news",
-      "price": 453.68,
-      "pct_change": 6.08,
-      "vol_ratio": null,
+    "SNOW": {
+      "ticker": "SNOW",
+      "source": "discovery",
+      "price": 323.27,
+      "pct_change": 7.76,
+      "vol_ratio": 2.25,
       "near_52wk": false,
-      "news_polarity": 0.11,
-      "claude_confidence": null,
-      "claude_reasoning": null,
-      "gap_catalyst": true
-    },
-    "SOFI": {
-      "ticker": "SOFI",
-      "source": "premarket_gap_news",
-      "price": 13.83,
-      "pct_change": 2.6,
-      "vol_ratio": null,
-      "near_52wk": false,
-      "news_polarity": 0.17,
-      "claude_confidence": null,
-      "claude_reasoning": null,
-      "gap_catalyst": true
+      "news_polarity": null,
+      "claude_confidence": 0.7,
+      "claude_reasoning": "auto-pass: vol>=2x and move>=7% (strong price action)",
+      "gap_catalyst": false
     }
   }
 }
