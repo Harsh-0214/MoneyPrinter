@@ -1,11 +1,12 @@
 {
   "tickers": [
-    "DXCM",
-    "PANW",
-    "NET",
     "CRWD",
-    "ZS",
-    "SNOW"
+    "ARM",
+    "PANW",
+    "SNOW",
+    "NET",
+    "DXCM",
+    "ZS"
   ],
   "meta": {
     "DXCM": {
@@ -79,6 +80,18 @@
       "claude_confidence": 0.68,
       "claude_reasoning": "SNOW is surging on a clear relative-strength rotation narrative: investors are selling Salesforce on weak AI monetization outlook and rotating into Snowflake as the perceived AI data infrastructure beneficiary, representing a credible short-term catalyst with sector-specific fundamental differentiation.",
       "gap_catalyst": false
+    },
+    "ARM": {
+      "ticker": "ARM",
+      "source": "premarket_gap_news",
+      "price": 179.74,
+      "pct_change": 3.34,
+      "vol_ratio": null,
+      "near_52wk": false,
+      "news_polarity": 0.21,
+      "claude_confidence": null,
+      "claude_reasoning": null,
+      "gap_catalyst": true
     }
   }
 }
