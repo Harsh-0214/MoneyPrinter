@@ -1,16 +1,68 @@
 {
   "tickers": [
-    "MDB",
+    "DXCM",
+    "PANW",
+    "NET",
+    "CRWD",
+    "ZS",
     "SNOW"
   ],
   "meta": {
-    "MDB": {
-      "ticker": "MDB",
+    "DXCM": {
+      "ticker": "DXCM",
       "source": "discovery",
-      "price": 270.98,
-      "pct_change": 19.53,
-      "vol_ratio": 3.84,
+      "price": 71.58,
+      "pct_change": 15.9,
+      "vol_ratio": 4.18,
       "near_52wk": false,
+      "news_polarity": null,
+      "claude_confidence": 0.7,
+      "claude_reasoning": "auto-pass: vol>=2x and move>=7% (strong price action)",
+      "gap_catalyst": false
+    },
+    "PANW": {
+      "ticker": "PANW",
+      "source": "discovery",
+      "price": 461.95,
+      "pct_change": 14.18,
+      "vol_ratio": 3.0,
+      "near_52wk": true,
+      "news_polarity": null,
+      "claude_confidence": 0.7,
+      "claude_reasoning": "auto-pass: vol>=2x and move>=7% (strong price action)",
+      "gap_catalyst": false
+    },
+    "NET": {
+      "ticker": "NET",
+      "source": "discovery",
+      "price": 374.91,
+      "pct_change": 13.59,
+      "vol_ratio": 2.81,
+      "near_52wk": false,
+      "news_polarity": null,
+      "claude_confidence": 0.7,
+      "claude_reasoning": "auto-pass: vol>=2x and move>=7% (strong price action)",
+      "gap_catalyst": false
+    },
+    "CRWD": {
+      "ticker": "CRWD",
+      "source": "discovery",
+      "price": 271.5,
+      "pct_change": 13.47,
+      "vol_ratio": 2.18,
+      "near_52wk": false,
+      "news_polarity": null,
+      "claude_confidence": 0.7,
+      "claude_reasoning": "auto-pass: vol>=2x and move>=7% (strong price action)",
+      "gap_catalyst": false
+    },
+    "ZS": {
+      "ticker": "ZS",
+      "source": "discovery",
+      "price": 302.64,
+      "pct_change": 14.17,
+      "vol_ratio": 2.03,
+      "near_52wk": true,
       "news_polarity": null,
       "claude_confidence": 0.7,
       "claude_reasoning": "auto-pass: vol>=2x and move>=7% (strong price action)",
@@ -19,13 +71,13 @@
     "SNOW": {
       "ticker": "SNOW",
       "source": "discovery",
-      "price": 323.27,
-      "pct_change": 7.76,
-      "vol_ratio": 2.25,
+      "price": 283.64,
+      "pct_change": 5.19,
+      "vol_ratio": 3.44,
       "near_52wk": false,
       "news_polarity": null,
-      "claude_confidence": 0.7,
-      "claude_reasoning": "auto-pass: vol>=2x and move>=7% (strong price action)",
+      "claude_confidence": 0.68,
+      "claude_reasoning": "SNOW is surging on a clear relative-strength rotation narrative: investors are selling Salesforce on weak AI monetization outlook and rotating into Snowflake as the perceived AI data infrastructure beneficiary, representing a credible short-term catalyst with sector-specific fundamental differentiation.",
       "gap_catalyst": false
     }
   }
