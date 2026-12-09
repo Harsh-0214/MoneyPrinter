@@ -1,5 +1,7 @@
 {
   "tickers": [
+    "SMCI",
+    "PLTR",
     "RBLX"
   ],
   "meta": {
@@ -14,6 +16,30 @@
       "claude_confidence": 0.6,
       "claude_reasoning": "Roblox's rollout of an AI game-making tool in the US is a credible product catalyst that could expand creator engagement and platform content, justifying the modest volume uptick and price move, though the 1.6x volume ratio is not overwhelmingly convincing so position sizing should remain cautious.",
       "gap_catalyst": false
+    },
+    "PLTR": {
+      "ticker": "PLTR",
+      "source": "premarket_gap_news",
+      "price": 184.02,
+      "pct_change": 3.6,
+      "vol_ratio": null,
+      "near_52wk": false,
+      "news_polarity": 0.17,
+      "claude_confidence": null,
+      "claude_reasoning": null,
+      "gap_catalyst": true
+    },
+    "SMCI": {
+      "ticker": "SMCI",
+      "source": "premarket_gap_news",
+      "price": 23.56,
+      "pct_change": 2.17,
+      "vol_ratio": null,
+      "near_52wk": false,
+      "news_polarity": 0.1,
+      "claude_confidence": null,
+      "claude_reasoning": null,
+      "gap_catalyst": true
     }
   }
 }
