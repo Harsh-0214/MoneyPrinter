@@ -1,31 +1,18 @@
 {
   "tickers": [
-    "RBLX",
-    "SHOP"
+    "RBLX"
   ],
   "meta": {
     "RBLX": {
       "ticker": "RBLX",
       "source": "discovery",
-      "price": 64.53,
-      "pct_change": 8.04,
-      "vol_ratio": 2.29,
+      "price": 68.44,
+      "pct_change": 6.05,
+      "vol_ratio": 1.65,
       "near_52wk": false,
       "news_polarity": null,
-      "claude_confidence": 0.7,
-      "claude_reasoning": "auto-pass: vol>=2x and move>=7% (strong price action)",
-      "gap_catalyst": false
-    },
-    "SHOP": {
-      "ticker": "SHOP",
-      "source": "discovery",
-      "price": 147.04,
-      "pct_change": 3.81,
-      "vol_ratio": 1.63,
-      "near_52wk": false,
-      "news_polarity": null,
-      "claude_confidence": 0.65,
-      "claude_reasoning": "Shopify's $18.1B Black Friday weekend GMV figure is a credible, fundamental catalyst indicating strong merchant activity and platform momentum, which justifies the modest volume uptick and price move as investors reassess near-term revenue estimates.",
+      "claude_confidence": 0.6,
+      "claude_reasoning": "Roblox's rollout of an AI game-making tool in the US is a credible product catalyst that could expand creator engagement and platform content, justifying the modest volume uptick and price move, though the 1.6x volume ratio is not overwhelmingly convincing so position sizing should remain cautious.",
       "gap_catalyst": false
     }
   }
