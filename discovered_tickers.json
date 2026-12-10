@@ -2,6 +2,7 @@
   "tickers": [
     "CHWY",
     "ADBE",
+    "SMCI",
     "RIVN",
     "SOXL"
   ],
@@ -53,6 +54,18 @@
       "claude_confidence": 0.7,
       "claude_reasoning": "auto-pass: vol>=2x and move>=7% (strong price action)",
       "gap_catalyst": false
+    },
+    "SMCI": {
+      "ticker": "SMCI",
+      "source": "premarket_gap_news",
+      "price": 23.41,
+      "pct_change": 4.84,
+      "vol_ratio": null,
+      "near_52wk": false,
+      "news_polarity": 0.18,
+      "claude_confidence": null,
+      "claude_reasoning": null,
+      "gap_catalyst": true
     }
   }
 }
