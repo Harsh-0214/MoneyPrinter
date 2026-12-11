@@ -1,71 +1,19 @@
 {
   "tickers": [
-    "CHWY",
-    "ADBE",
-    "SMCI",
-    "RIVN",
-    "SOXL"
+    "CHWY"
   ],
   "meta": {
     "CHWY": {
       "ticker": "CHWY",
       "source": "discovery",
-      "price": 26.36,
-      "pct_change": 28.11,
-      "vol_ratio": 5.93,
+      "price": 25.1,
+      "pct_change": 4.8,
+      "vol_ratio": 2.05,
       "near_52wk": false,
       "news_polarity": null,
-      "claude_confidence": 0.7,
-      "claude_reasoning": "auto-pass: vol>=2x and move>=7% (strong price action)",
+      "claude_confidence": 0.65,
+      "claude_reasoning": "Headlines suggest Chewy reported earnings with positive momentum ('Earnings Zoomies'), which is an acceptable fundamental catalyst, though the moderate volume ratio (2.0x) and need to verify actual beat magnitude warrants cautious monitoring rather than aggressive positioning.",
       "gap_catalyst": false
-    },
-    "ADBE": {
-      "ticker": "ADBE",
-      "source": "discovery",
-      "price": 195.76,
-      "pct_change": 11.22,
-      "vol_ratio": 2.86,
-      "near_52wk": false,
-      "news_polarity": null,
-      "claude_confidence": 0.7,
-      "claude_reasoning": "auto-pass: vol>=2x and move>=7% (strong price action)",
-      "gap_catalyst": false
-    },
-    "RIVN": {
-      "ticker": "RIVN",
-      "source": "discovery",
-      "price": 10.8,
-      "pct_change": 8.82,
-      "vol_ratio": 2.22,
-      "near_52wk": false,
-      "news_polarity": null,
-      "claude_confidence": 0.7,
-      "claude_reasoning": "auto-pass: vol>=2x and move>=7% (strong price action)",
-      "gap_catalyst": false
-    },
-    "SOXL": {
-      "ticker": "SOXL",
-      "source": "discovery",
-      "price": 35.13,
-      "pct_change": 7.65,
-      "vol_ratio": 2.01,
-      "near_52wk": false,
-      "news_polarity": null,
-      "claude_confidence": 0.7,
-      "claude_reasoning": "auto-pass: vol>=2x and move>=7% (strong price action)",
-      "gap_catalyst": false
-    },
-    "SMCI": {
-      "ticker": "SMCI",
-      "source": "premarket_gap_news",
-      "price": 23.41,
-      "pct_change": 4.84,
-      "vol_ratio": null,
-      "near_52wk": false,
-      "news_polarity": 0.18,
-      "claude_confidence": null,
-      "claude_reasoning": null,
-      "gap_catalyst": true
     }
   }
 }
