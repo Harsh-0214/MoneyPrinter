@@ -1,18 +1,83 @@
 {
   "tickers": [
-    "CHWY"
+    "FANG",
+    "SHOP",
+    "GME",
+    "AFRM",
+    "HAL",
+    "NFLX"
   ],
   "meta": {
-    "CHWY": {
-      "ticker": "CHWY",
+    "FANG": {
+      "ticker": "FANG",
       "source": "discovery",
-      "price": 25.1,
-      "pct_change": 4.8,
-      "vol_ratio": 2.05,
+      "price": 170.02,
+      "pct_change": 5.8,
+      "vol_ratio": 1.88,
+      "near_52wk": false,
+      "news_polarity": null,
+      "claude_confidence": 0.72,
+      "claude_reasoning": "Diamondback Energy's $5 billion acquisition of Double Eagle's Midland Basin stake is a concrete, material corporate catalyst that justifies the elevated volume and price appreciation, with potential for continued momentum as analysts reprice the expanded asset base and production outlook.",
+      "gap_catalyst": false
+    },
+    "SHOP": {
+      "ticker": "SHOP",
+      "source": "discovery",
+      "price": 161.23,
+      "pct_change": 10.24,
+      "vol_ratio": 9.99,
+      "near_52wk": false,
+      "news_polarity": null,
+      "claude_confidence": 0.7,
+      "claude_reasoning": "auto-pass: vol>=2x and move>=7% (strong price action)",
+      "gap_catalyst": false
+    },
+    "GME": {
+      "ticker": "GME",
+      "source": "discovery",
+      "price": 20.8,
+      "pct_change": 17.56,
+      "vol_ratio": 4.13,
+      "near_52wk": false,
+      "news_polarity": null,
+      "claude_confidence": 0.7,
+      "claude_reasoning": "auto-pass: vol>=2x and move>=7% (strong price action)",
+      "gap_catalyst": false
+    },
+    "AFRM": {
+      "ticker": "AFRM",
+      "source": "discovery",
+      "price": 66.17,
+      "pct_change": 7.4,
+      "vol_ratio": 2.2,
+      "near_52wk": false,
+      "news_polarity": null,
+      "claude_confidence": 0.7,
+      "claude_reasoning": "auto-pass: vol>=2x and move>=7% (strong price action)",
+      "gap_catalyst": false
+    },
+    "HAL": {
+      "ticker": "HAL",
+      "source": "discovery",
+      "price": 27.82,
+      "pct_change": 7.99,
+      "vol_ratio": 1.95,
       "near_52wk": false,
       "news_polarity": null,
       "claude_confidence": 0.65,
-      "claude_reasoning": "Headlines suggest Chewy reported earnings with positive momentum ('Earnings Zoomies'), which is an acceptable fundamental catalyst, though the moderate volume ratio (2.0x) and need to verify actual beat magnitude warrants cautious monitoring rather than aggressive positioning.",
+      "claude_reasoning": "A CEO succession announcement combined with an expanded share repurchase program represents a credible corporate catalyst that often drives short-term re-rating, though the durability depends on market interpretation of the new leadership and buyback commitment size.",
+      "gap_catalyst": false
+    },
+    "NFLX": {
+      "ticker": "NFLX",
+      "source": "discovery",
+      "price": 61.89,
+      "pct_change": 3.15,
+      "vol_ratio": 1.52,
+      "near_52wk": false,
+      "news_polarity": null,
+      "claude_confidence": 0.62,
+      "claude_reasoning": "Netflix reportedly winning a $4 billion bid for the 2030 and 2034 FIFA Men's World Cups represents a credible, major content rights catalyst that expands its live sports portfolio and could drive subscriber growth, justifying the modest price move and elevated volume.",
       "gap_catalyst": false
     }
   }
