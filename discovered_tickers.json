@@ -1,11 +1,14 @@
 {
   "tickers": [
     "FANG",
-    "SHOP",
-    "GME",
+    "NFLX",
+    "AMD",
     "AFRM",
+    "GME",
+    "ARM",
     "HAL",
-    "NFLX"
+    "META",
+    "SHOP"
   ],
   "meta": {
     "FANG": {
@@ -79,6 +82,42 @@
       "claude_confidence": 0.62,
       "claude_reasoning": "Netflix reportedly winning a $4 billion bid for the 2030 and 2034 FIFA Men's World Cups represents a credible, major content rights catalyst that expands its live sports portfolio and could drive subscriber growth, justifying the modest price move and elevated volume.",
       "gap_catalyst": false
+    },
+    "META": {
+      "ticker": "META",
+      "source": "premarket_gap_news",
+      "price": 682.8,
+      "pct_change": 5.12,
+      "vol_ratio": null,
+      "near_52wk": false,
+      "news_polarity": 0.11,
+      "claude_confidence": null,
+      "claude_reasoning": null,
+      "gap_catalyst": true
+    },
+    "AMD": {
+      "ticker": "AMD",
+      "source": "premarket_gap_news",
+      "price": 420.69,
+      "pct_change": 3.25,
+      "vol_ratio": null,
+      "near_52wk": false,
+      "news_polarity": 0.19,
+      "claude_confidence": null,
+      "claude_reasoning": null,
+      "gap_catalyst": true
+    },
+    "ARM": {
+      "ticker": "ARM",
+      "source": "premarket_gap_news",
+      "price": 157.04,
+      "pct_change": 3.23,
+      "vol_ratio": null,
+      "near_52wk": false,
+      "news_polarity": 0.14,
+      "claude_confidence": null,
+      "claude_reasoning": null,
+      "gap_catalyst": true
     }
   }
 }
