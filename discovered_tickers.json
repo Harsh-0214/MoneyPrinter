@@ -1,7 +1,8 @@
 {
   "tickers": [
-    "BMY",
     "ORCL",
+    "TSLA",
+    "BMY",
     "HAL"
   ],
   "meta": {
@@ -40,6 +41,18 @@
       "claude_confidence": 0.62,
       "claude_reasoning": "The CEO succession announcement (Shannon Slocum replacing Jeff Miller) combined with an expanded share repurchase program represents a credible corporate catalyst that could drive short-term price discovery, though the durability depends on market reception to the new leadership and buyback size details.",
       "gap_catalyst": false
+    },
+    "TSLA": {
+      "ticker": "TSLA",
+      "source": "premarket_gap_news",
+      "price": 371.88,
+      "pct_change": 6.53,
+      "vol_ratio": null,
+      "near_52wk": false,
+      "news_polarity": 0.14,
+      "claude_confidence": null,
+      "claude_reasoning": null,
+      "gap_catalyst": true
     }
   }
 }
