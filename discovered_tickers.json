@@ -1,58 +1,28 @@
 {
   "tickers": [
-    "FANG",
-    "NFLX",
-    "AMD",
-    "AFRM",
-    "GME",
-    "ARM",
-    "HAL",
-    "META",
-    "SHOP"
+    "BMY",
+    "ORCL",
+    "HAL"
   ],
   "meta": {
-    "FANG": {
-      "ticker": "FANG",
+    "BMY": {
+      "ticker": "BMY",
       "source": "discovery",
-      "price": 170.02,
-      "pct_change": 5.8,
-      "vol_ratio": 1.88,
-      "near_52wk": false,
-      "news_polarity": null,
-      "claude_confidence": 0.72,
-      "claude_reasoning": "Diamondback Energy's $5 billion acquisition of Double Eagle's Midland Basin stake is a concrete, material corporate catalyst that justifies the elevated volume and price appreciation, with potential for continued momentum as analysts reprice the expanded asset base and production outlook.",
-      "gap_catalyst": false
-    },
-    "SHOP": {
-      "ticker": "SHOP",
-      "source": "discovery",
-      "price": 161.23,
-      "pct_change": 10.24,
-      "vol_ratio": 9.99,
+      "price": 54.86,
+      "pct_change": 8.43,
+      "vol_ratio": 3.86,
       "near_52wk": false,
       "news_polarity": null,
       "claude_confidence": 0.7,
       "claude_reasoning": "auto-pass: vol>=2x and move>=7% (strong price action)",
       "gap_catalyst": false
     },
-    "GME": {
-      "ticker": "GME",
+    "ORCL": {
+      "ticker": "ORCL",
       "source": "discovery",
-      "price": 20.8,
-      "pct_change": 17.56,
-      "vol_ratio": 4.13,
-      "near_52wk": false,
-      "news_polarity": null,
-      "claude_confidence": 0.7,
-      "claude_reasoning": "auto-pass: vol>=2x and move>=7% (strong price action)",
-      "gap_catalyst": false
-    },
-    "AFRM": {
-      "ticker": "AFRM",
-      "source": "discovery",
-      "price": 66.17,
-      "pct_change": 7.4,
-      "vol_ratio": 2.2,
+      "price": 104.63,
+      "pct_change": 7.69,
+      "vol_ratio": 2.01,
       "near_52wk": false,
       "news_polarity": null,
       "claude_confidence": 0.7,
@@ -62,62 +32,14 @@
     "HAL": {
       "ticker": "HAL",
       "source": "discovery",
-      "price": 27.82,
-      "pct_change": 7.99,
-      "vol_ratio": 1.95,
-      "near_52wk": false,
-      "news_polarity": null,
-      "claude_confidence": 0.65,
-      "claude_reasoning": "A CEO succession announcement combined with an expanded share repurchase program represents a credible corporate catalyst that often drives short-term re-rating, though the durability depends on market interpretation of the new leadership and buyback commitment size.",
-      "gap_catalyst": false
-    },
-    "NFLX": {
-      "ticker": "NFLX",
-      "source": "discovery",
-      "price": 61.89,
-      "pct_change": 3.15,
-      "vol_ratio": 1.52,
+      "price": 26.77,
+      "pct_change": 3.79,
+      "vol_ratio": 1.57,
       "near_52wk": false,
       "news_polarity": null,
       "claude_confidence": 0.62,
-      "claude_reasoning": "Netflix reportedly winning a $4 billion bid for the 2030 and 2034 FIFA Men's World Cups represents a credible, major content rights catalyst that expands its live sports portfolio and could drive subscriber growth, justifying the modest price move and elevated volume.",
+      "claude_reasoning": "The CEO succession announcement (Shannon Slocum replacing Jeff Miller) combined with an expanded share repurchase program represents a credible corporate catalyst that could drive short-term price discovery, though the durability depends on market reception to the new leadership and buyback size details.",
       "gap_catalyst": false
-    },
-    "META": {
-      "ticker": "META",
-      "source": "premarket_gap_news",
-      "price": 682.8,
-      "pct_change": 5.12,
-      "vol_ratio": null,
-      "near_52wk": false,
-      "news_polarity": 0.11,
-      "claude_confidence": null,
-      "claude_reasoning": null,
-      "gap_catalyst": true
-    },
-    "AMD": {
-      "ticker": "AMD",
-      "source": "premarket_gap_news",
-      "price": 420.69,
-      "pct_change": 3.25,
-      "vol_ratio": null,
-      "near_52wk": false,
-      "news_polarity": 0.19,
-      "claude_confidence": null,
-      "claude_reasoning": null,
-      "gap_catalyst": true
-    },
-    "ARM": {
-      "ticker": "ARM",
-      "source": "premarket_gap_news",
-      "price": 157.04,
-      "pct_change": 3.23,
-      "vol_ratio": null,
-      "near_52wk": false,
-      "news_polarity": 0.14,
-      "claude_confidence": null,
-      "claude_reasoning": null,
-      "gap_catalyst": true
     }
   }
 }
