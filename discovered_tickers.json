@@ -1,6 +1,9 @@
 {
   "tickers": [
     "NET",
+    "AVGO",
+    "TSLA",
+    "MRVL",
     "ORCL"
   ],
   "meta": {
@@ -27,6 +30,42 @@
       "claude_confidence": 0.7,
       "claude_reasoning": "auto-pass: vol>=2x and move>=7% (strong price action)",
       "gap_catalyst": false
+    },
+    "MRVL": {
+      "ticker": "MRVL",
+      "source": "premarket_gap_news",
+      "price": 156.12,
+      "pct_change": 5.84,
+      "vol_ratio": null,
+      "near_52wk": false,
+      "news_polarity": 0.14,
+      "claude_confidence": null,
+      "claude_reasoning": null,
+      "gap_catalyst": true
+    },
+    "AVGO": {
+      "ticker": "AVGO",
+      "source": "premarket_gap_news",
+      "price": 361.32,
+      "pct_change": 3.76,
+      "vol_ratio": null,
+      "near_52wk": false,
+      "news_polarity": 0.1,
+      "claude_confidence": null,
+      "claude_reasoning": null,
+      "gap_catalyst": true
+    },
+    "TSLA": {
+      "ticker": "TSLA",
+      "source": "premarket_gap_news",
+      "price": 370.38,
+      "pct_change": 2.2,
+      "vol_ratio": null,
+      "near_52wk": false,
+      "news_polarity": 0.17,
+      "claude_confidence": null,
+      "claude_reasoning": null,
+      "gap_catalyst": true
     }
   }
 }
