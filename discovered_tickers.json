@@ -1,17 +1,15 @@
 {
   "tickers": [
-    "ORCL",
-    "TSLA",
-    "BMY",
-    "HAL"
+    "NET",
+    "ORCL"
   ],
   "meta": {
-    "BMY": {
-      "ticker": "BMY",
+    "NET": {
+      "ticker": "NET",
       "source": "discovery",
-      "price": 54.86,
-      "pct_change": 8.43,
-      "vol_ratio": 3.86,
+      "price": 343.83,
+      "pct_change": 10.36,
+      "vol_ratio": 2.91,
       "near_52wk": false,
       "news_polarity": null,
       "claude_confidence": 0.7,
@@ -21,38 +19,14 @@
     "ORCL": {
       "ticker": "ORCL",
       "source": "discovery",
-      "price": 104.63,
-      "pct_change": 7.69,
-      "vol_ratio": 2.01,
+      "price": 111.25,
+      "pct_change": 12.88,
+      "vol_ratio": 2.81,
       "near_52wk": false,
       "news_polarity": null,
       "claude_confidence": 0.7,
       "claude_reasoning": "auto-pass: vol>=2x and move>=7% (strong price action)",
       "gap_catalyst": false
-    },
-    "HAL": {
-      "ticker": "HAL",
-      "source": "discovery",
-      "price": 26.77,
-      "pct_change": 3.79,
-      "vol_ratio": 1.57,
-      "near_52wk": false,
-      "news_polarity": null,
-      "claude_confidence": 0.62,
-      "claude_reasoning": "The CEO succession announcement (Shannon Slocum replacing Jeff Miller) combined with an expanded share repurchase program represents a credible corporate catalyst that could drive short-term price discovery, though the durability depends on market reception to the new leadership and buyback size details.",
-      "gap_catalyst": false
-    },
-    "TSLA": {
-      "ticker": "TSLA",
-      "source": "premarket_gap_news",
-      "price": 371.88,
-      "pct_change": 6.53,
-      "vol_ratio": null,
-      "near_52wk": false,
-      "news_polarity": 0.14,
-      "claude_confidence": null,
-      "claude_reasoning": null,
-      "gap_catalyst": true
     }
   }
 }
