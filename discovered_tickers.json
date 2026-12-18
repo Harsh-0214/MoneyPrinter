@@ -1,6 +1,10 @@
 {
   "tickers": [
+    "MSTR",
+    "SMCI",
+    "AMD",
     "WOLF",
+    "MSFT",
     "MRNA"
   ],
   "meta": {
@@ -27,6 +31,54 @@
       "claude_confidence": 0.7,
       "claude_reasoning": "auto-pass: vol>=2x and move>=7% (strong price action)",
       "gap_catalyst": false
+    },
+    "AMD": {
+      "ticker": "AMD",
+      "source": "premarket_gap_news",
+      "price": 499.92,
+      "pct_change": 10.13,
+      "vol_ratio": null,
+      "near_52wk": false,
+      "news_polarity": 0.1,
+      "claude_confidence": null,
+      "claude_reasoning": null,
+      "gap_catalyst": true
+    },
+    "SMCI": {
+      "ticker": "SMCI",
+      "source": "premarket_gap_news",
+      "price": 24.94,
+      "pct_change": 8.32,
+      "vol_ratio": null,
+      "near_52wk": false,
+      "news_polarity": 0.19,
+      "claude_confidence": null,
+      "claude_reasoning": null,
+      "gap_catalyst": true
+    },
+    "MSFT": {
+      "ticker": "MSFT",
+      "source": "premarket_gap_news",
+      "price": 441.45,
+      "pct_change": 4.7,
+      "vol_ratio": null,
+      "near_52wk": false,
+      "news_polarity": 0.11,
+      "claude_confidence": null,
+      "claude_reasoning": null,
+      "gap_catalyst": true
+    },
+    "MSTR": {
+      "ticker": "MSTR",
+      "source": "premarket_gap_news",
+      "price": 55.05,
+      "pct_change": 2.59,
+      "vol_ratio": null,
+      "near_52wk": false,
+      "news_polarity": 0.24,
+      "claude_confidence": null,
+      "claude_reasoning": null,
+      "gap_catalyst": true
     }
   }
 }
