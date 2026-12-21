@@ -1,84 +1,58 @@
 {
   "tickers": [
-    "MSTR",
-    "SMCI",
-    "AMD",
-    "WOLF",
-    "MSFT",
-    "MRNA"
+    "NKE",
+    "MU",
+    "CRWD",
+    "CMCSA"
   ],
   "meta": {
-    "WOLF": {
-      "ticker": "WOLF",
+    "NKE": {
+      "ticker": "NKE",
       "source": "discovery",
-      "price": 29.59,
-      "pct_change": 36.8,
-      "vol_ratio": 4.25,
+      "price": 31.55,
+      "pct_change": 7.34,
+      "vol_ratio": 2.37,
       "near_52wk": false,
       "news_polarity": null,
       "claude_confidence": 0.7,
       "claude_reasoning": "auto-pass: vol>=2x and move>=7% (strong price action)",
       "gap_catalyst": false
     },
-    "MRNA": {
-      "ticker": "MRNA",
+    "MU": {
+      "ticker": "MU",
       "source": "discovery",
-      "price": 241.81,
-      "pct_change": 9.47,
-      "vol_ratio": 2.74,
+      "price": 801.15,
+      "pct_change": 7.06,
+      "vol_ratio": 2.12,
       "near_52wk": false,
       "news_polarity": null,
       "claude_confidence": 0.7,
       "claude_reasoning": "auto-pass: vol>=2x and move>=7% (strong price action)",
       "gap_catalyst": false
     },
-    "AMD": {
-      "ticker": "AMD",
-      "source": "premarket_gap_news",
-      "price": 499.92,
-      "pct_change": 10.13,
-      "vol_ratio": null,
+    "CRWD": {
+      "ticker": "CRWD",
+      "source": "discovery",
+      "price": 255.07,
+      "pct_change": 5.78,
+      "vol_ratio": 2.44,
       "near_52wk": false,
-      "news_polarity": 0.1,
-      "claude_confidence": null,
-      "claude_reasoning": null,
-      "gap_catalyst": true
+      "news_polarity": null,
+      "claude_confidence": 0.68,
+      "claude_reasoning": "CRWD is moving on a credible fundamental catalyst: reported speculation of a major acquisition deal (Zscaler megadeal) combined with Wall Street optimism around AI-driven cybersecurity spending, supported by a Wells Fargo target hike \u2014 these are identifiable, sector-relevant drivers, though deal speculation carries execution risk and headlines remain unconfirmed.",
+      "gap_catalyst": false
     },
-    "SMCI": {
-      "ticker": "SMCI",
-      "source": "premarket_gap_news",
-      "price": 24.94,
-      "pct_change": 8.32,
-      "vol_ratio": null,
+    "CMCSA": {
+      "ticker": "CMCSA",
+      "source": "discovery",
+      "price": 26.63,
+      "pct_change": 4.31,
+      "vol_ratio": 2.51,
       "near_52wk": false,
-      "news_polarity": 0.19,
-      "claude_confidence": null,
-      "claude_reasoning": null,
-      "gap_catalyst": true
-    },
-    "MSFT": {
-      "ticker": "MSFT",
-      "source": "premarket_gap_news",
-      "price": 441.45,
-      "pct_change": 4.7,
-      "vol_ratio": null,
-      "near_52wk": false,
-      "news_polarity": 0.11,
-      "claude_confidence": null,
-      "claude_reasoning": null,
-      "gap_catalyst": true
-    },
-    "MSTR": {
-      "ticker": "MSTR",
-      "source": "premarket_gap_news",
-      "price": 55.05,
-      "pct_change": 2.59,
-      "vol_ratio": null,
-      "near_52wk": false,
-      "news_polarity": 0.24,
-      "claude_confidence": null,
-      "claude_reasoning": null,
-      "gap_catalyst": true
+      "news_polarity": null,
+      "claude_confidence": 0.62,
+      "claude_reasoning": "Optimum/Altice's bankruptcy filing is a credible competitive catalyst for Comcast, as it removes a heavily indebted cable rival from the market, potentially allowing CMCSA to capture displaced subscribers and improve pricing power in overlapping markets.",
+      "gap_catalyst": false
     }
   }
 }
