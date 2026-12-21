@@ -1,9 +1,14 @@
 {
   "tickers": [
-    "NKE",
+    "SOFI",
     "MU",
-    "CRWD",
-    "CMCSA"
+    "GOOGL",
+    "NVDA",
+    "NKE",
+    "META",
+    "PLTR",
+    "CMCSA",
+    "CRWD"
   ],
   "meta": {
     "NKE": {
@@ -53,6 +58,66 @@
       "claude_confidence": 0.62,
       "claude_reasoning": "Optimum/Altice's bankruptcy filing is a credible competitive catalyst for Comcast, as it removes a heavily indebted cable rival from the market, potentially allowing CMCSA to capture displaced subscribers and improve pricing power in overlapping markets.",
       "gap_catalyst": false
+    },
+    "PLTR": {
+      "ticker": "PLTR",
+      "source": "premarket_gap_news",
+      "price": 205.08,
+      "pct_change": 5.3,
+      "vol_ratio": null,
+      "near_52wk": false,
+      "news_polarity": 0.11,
+      "claude_confidence": null,
+      "claude_reasoning": null,
+      "gap_catalyst": true
+    },
+    "GOOGL": {
+      "ticker": "GOOGL",
+      "source": "premarket_gap_news",
+      "price": 293.06,
+      "pct_change": 4.73,
+      "vol_ratio": null,
+      "near_52wk": false,
+      "news_polarity": 0.21,
+      "claude_confidence": null,
+      "claude_reasoning": null,
+      "gap_catalyst": true
+    },
+    "SOFI": {
+      "ticker": "SOFI",
+      "source": "premarket_gap_news",
+      "price": 13.13,
+      "pct_change": 4.08,
+      "vol_ratio": null,
+      "near_52wk": false,
+      "news_polarity": 0.24,
+      "claude_confidence": null,
+      "claude_reasoning": null,
+      "gap_catalyst": true
+    },
+    "NVDA": {
+      "ticker": "NVDA",
+      "source": "premarket_gap_news",
+      "price": 143.02,
+      "pct_change": 3.8,
+      "vol_ratio": null,
+      "near_52wk": false,
+      "news_polarity": 0.11,
+      "claude_confidence": null,
+      "claude_reasoning": null,
+      "gap_catalyst": true
+    },
+    "META": {
+      "ticker": "META",
+      "source": "premarket_gap_news",
+      "price": 727.5,
+      "pct_change": 3.42,
+      "vol_ratio": null,
+      "near_52wk": false,
+      "news_polarity": 0.19,
+      "claude_confidence": null,
+      "claude_reasoning": null,
+      "gap_catalyst": true
     }
   }
 }
