@@ -1,4 +1,19 @@
 {
-  "tickers": [],
-  "meta": {}
+  "tickers": [
+    "COIN"
+  ],
+  "meta": {
+    "COIN": {
+      "ticker": "COIN",
+      "source": "premarket_gap_news",
+      "price": 96.82,
+      "pct_change": 3.36,
+      "vol_ratio": null,
+      "near_52wk": false,
+      "news_polarity": 0.18,
+      "claude_confidence": null,
+      "claude_reasoning": null,
+      "gap_catalyst": true
+    }
+  }
 }
