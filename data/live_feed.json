@@ -18,7 +18,11 @@
         "premarket",
         "market_open",
         "continuous"
-      ]
+      ],
+      "pnl_dollar": 0,
+      "trades_executed": 0,
+      "win_rate": 0,
+      "portfolio_value": 33098.08
     },
     "2026-12-21": {
       "date": "2026-12-21",
@@ -54880,20 +54884,20 @@
     }
   ],
   "portfolio": {
-    "updated": "2026-12-22T20:59:49.565747+00:00",
-    "equity": 33095.68,
+    "updated": "2026-12-22T21:15:48.681828+00:00",
+    "equity": 33098.08,
     "cash": 30250.83,
-    "buying_power": 128028.0,
+    "buying_power": 128033.55,
     "positions": [
       {
         "ticker": "CMCSA",
         "qty": 62.0,
         "side": "long",
         "avg_entry": 26.43,
-        "current": 26.915,
-        "market_value": 1668.73,
-        "unrealized_pl": 30.07,
-        "unrealized_plpc": 0.01835,
+        "current": 26.93,
+        "market_value": 1669.66,
+        "unrealized_pl": 31.0,
+        "unrealized_plpc": 0.01892,
         "stop_loss": 25.23,
         "take_profit": 30.51,
         "strategy": "breakout",
@@ -54905,10 +54909,10 @@
         "qty": 3.0,
         "side": "long",
         "avg_entry": 399.656667,
-        "current": 392.04,
-        "market_value": 1176.12,
-        "unrealized_pl": -22.850001,
-        "unrealized_plpc": -0.01906,
+        "current": 392.53,
+        "market_value": 1177.59,
+        "unrealized_pl": -21.380001,
+        "unrealized_plpc": -0.01783,
         "stop_loss": 374.54,
         "take_profit": 485.42,
         "strategy": "breakout",
