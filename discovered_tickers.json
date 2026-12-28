@@ -6,8 +6,8 @@
     "MP": {
       "ticker": "MP",
       "source": "discovery",
-      "price": 43.64,
-      "pct_change": 8.9,
+      "price": 43.66,
+      "pct_change": 8.95,
       "vol_ratio": 3.06,
       "near_52wk": false,
       "news_polarity": null,
