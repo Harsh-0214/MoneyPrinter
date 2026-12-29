@@ -6,13 +6,13 @@
     "MP": {
       "ticker": "MP",
       "source": "discovery",
-      "price": 43.66,
-      "pct_change": 8.95,
-      "vol_ratio": 3.06,
+      "price": 42.77,
+      "pct_change": 2.82,
+      "vol_ratio": 3.93,
       "near_52wk": false,
       "news_polarity": null,
-      "claude_confidence": 0.7,
-      "claude_reasoning": "auto-pass: vol>=2x and move>=7% (strong price action)",
+      "claude_confidence": 0.68,
+      "claude_reasoning": "MP Materials, the dominant US rare earth miner and processor, is experiencing a credible fundamental catalyst driven by escalating US-China chip/tech trade tensions and potential restrictions on Chinese rare earth exports, which directly benefits MP as the primary domestic alternative supply source \u2014 the ~20% weekly surge and elevated volume reflect genuine policy-driven demand repricing rather than pure momentum.",
       "gap_catalyst": false
     }
   }
