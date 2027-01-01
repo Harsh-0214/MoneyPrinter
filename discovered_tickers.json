@@ -1,18 +1,18 @@
 {
   "tickers": [
-    "WBD"
+    "FCX"
   ],
   "meta": {
-    "WBD": {
-      "ticker": "WBD",
+    "FCX": {
+      "ticker": "FCX",
       "source": "discovery",
-      "price": 30.99,
-      "pct_change": 0.16,
-      "vol_ratio": 14.19,
-      "near_52wk": true,
+      "price": 56.27,
+      "pct_change": 12.51,
+      "vol_ratio": 3.17,
+      "near_52wk": false,
       "news_polarity": null,
-      "claude_confidence": 0.62,
-      "claude_reasoning": "WBD is seeing credible content distribution catalysts \u2014 UFC moving to TNT signals a major live sports rights win, complemented by CFP studio collaboration and Netflix acquisition speculation that, even if unresolved, creates short-term sentiment momentum around the company's strategic value; however, the muted price move (+0.2%) despite extreme volume (14.2x) and proximity to 52-week highs warrant caution and tight risk management.",
+      "claude_confidence": 0.7,
+      "claude_reasoning": "auto-pass: vol>=2x and move>=7% (strong price action)",
       "gap_catalyst": false
     }
   }
